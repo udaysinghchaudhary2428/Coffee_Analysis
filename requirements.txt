@@ -1,9 +1,9 @@
-streamlit==1.58.0
+streamlit
 
-pandas==2.3.3
+pandas
 
-numpy==2.2.6
+numpy
 
-matplotlib==3.10.9
+matplotlib
 
-seaborn==0.13.2
+seaborn
